@@ -1,0 +1,5 @@
+En esta unidad se estudiaron los tipos de datos, los operadores y las estructuras de control de flujo, que son fundamentales para la programación. Los tipos de datos permiten definir qué tipo de información se va a manejar, como números, textos o valores lógicos.
+
+También se aprendió sobre los operadores aritméticos, relacionales y lógicos, los cuales sirven para realizar cálculos y comparaciones dentro de un programa. Estos operadores son necesarios para tomar decisiones y ejecutar instrucciones correctamente.
+
+Uno de los temas más importantes fue el uso de las estructuras de control de flujo, especialmente las condicionales como if, else y else if, ya que permiten que un programa tome decisiones según se cumplan o no ciertas condiciones. El aspecto que resultó un poco más complicado fue combinar operadores lógicos dentro de las condiciones, pero con ejemplos prácticos se logró entender mejor.

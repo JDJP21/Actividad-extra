@@ -1,0 +1,5 @@
+En esta unidad se estudió el sistema binario, que es la base del funcionamiento de las computadoras. Se aprendió que el sistema binario utiliza únicamente dos valores: 0 y 1, y que estos valores representan estados eléctricos dentro del hardware, como encendido y apagado.
+
+Uno de los temas más importantes fue entender cómo los números decimales se convierten a binario y viceversa, ya que esto permite comprender cómo la computadora interpreta la información. También se abordó la importancia del sistema binario en la representación de datos como números, letras y símbolos.
+
+El tema que más dificultad presentó fue la conversión de números de decimal a binario, ya que requiere seguir varios pasos y prestar atención al orden de los residuos. Sin embargo, con la práctica se volvió más comprensible.
